@@ -1,52 +1,45 @@
 {
-  "generatedAt": "2026-11-23T16:01:42.661Z",
+  "generatedAt": "2026-11-30T16:59:03.762Z",
   "generatedBy": "serpapi-google",
   "notes": "Generated from public search results. Values that cannot be confidently extracted are stored as null or unknown. Verify details on official conference websites.",
   "items": [
     {
-      "id": "11th-world-conference-on-social-sciences-conference2go-com-conferences-world-con",
-      "title": "11th World Conference on Social Sciences",
-      "startDate": "2027-06-18",
-      "endDate": "2027-06-20",
-      "city": "Amsterdam",
-      "country": "Netherlands",
+      "id": "hic-2027-huminfra-conference-2027-easychair-org-cfp-hic2027",
+      "title": "HiC 2027: Huminfra Conference 2027",
+      "startDate": "2027-08-18",
+      "endDate": "2027-08-19",
+      "city": null,
+      "country": "Sweden",
       "continent": "Europe",
       "categories": [
+        "Digital humanities",
         "Social sciences",
-        "Education",
-        "Cultural studies",
-        "Humanities",
-        "Literature"
+        "Humanities"
       ],
-      "description": "Nov 15, 2026. 11th World Conference on Social Sciences, Amsterdam, Netherlands, 18–20 June 2027. About & call for papers. With a call that gives language ...",
-      "cfpDeadline": "2027-05-28",
+      "description": "Huminfra Conference 2027 (HiC 2027). 18–19 August 2027 | Växjö, Sweden. Pre ... digital humanities community from across Europe. Call for Submissions. We ...",
+      "cfpDeadline": "2027-08-18",
       "submissionStatus": "open",
-      "officialUrl": "https://conference2go.com/conferences/world-conference-on-social-sciences-7/2027",
-      "sourceUrl": "https://conference2go.com/conferences/world-conference-on-social-sciences-7/2027",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://easychair.org/cfp/hic2027",
+      "sourceUrl": "https://easychair.org/cfp/hic2027",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "twenty-second-international-conference-on-interdisciplinary-call-for-papers-sas-",
-      "title": "Twenty-Second International Conference on Interdisciplinary",
-      "startDate": "2027-06-15",
-      "endDate": null,
-      "city": "Paris",
-      "country": "France",
+      "id": "arts-conferences-in-united-kingdom-2026-cfp-cie-conferenceineurope-net-arts-unit",
+      "title": "Arts Conferences in United Kingdom 2026 + CFP | CIE",
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-05",
+      "city": null,
+      "country": "United Kingdom",
       "continent": "Europe",
       "categories": [
-        "Social sciences",
-        "Education",
-        "Cultural studies",
-        "Humanities",
-        "Literature",
-        "Pedagogy"
+        "Interdisciplinary arts"
       ],
-      "description": "Jul 28, 2026. Twenty-Second International Conference on Interdisciplinary Social Sciences, Sorbonne Université, Paris, France, 15-17 July 2027.",
-      "cfpDeadline": "2027-06-15",
+      "description": "FEB4–52027. International Conference on Arts and Cultural Management. Thu, Feb 4 – 5, 2027 Manchester, United KingdomInterdisciplinaryArts. View · FEB17–182027 ...",
+      "cfpDeadline": "2027-02-04",
       "submissionStatus": "open",
-      "officialUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/07/28/twenty-second-international-conference-on-interdisciplinary-social-sciences",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/07/28/twenty-second-international-conference-on-interdisciplinary-social-sciences",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://conferenceineurope.net/arts/united-kingdom",
+      "sourceUrl": "https://conferenceineurope.net/arts/united-kingdom",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "the-european-conference-on-education-ece-ece-iafor-org-call-for-papers",
@@ -65,45 +58,25 @@
       "submissionStatus": "open",
       "officialUrl": "https://ece.iafor.org/call-for-papers",
       "sourceUrl": "https://ece.iafor.org/call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "calls-for-papers-for-conferences-taking-place-in-july-2027-essenglish-org-cfp-co",
-      "title": "Calls for papers for conferences taking place in July 2027",
-      "startDate": "2027-07-06",
-      "endDate": "2027-07-09",
+      "id": "arts-conferences-in-poland-2026-cfp-cie-conferenceineurope-net-arts-poland",
+      "title": "Arts Conferences in Poland 2026 + CFP | CIE",
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-27",
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
-        "Literature"
+        "Interdisciplinary arts"
       ],
-      "description": "The 19th International Connotations Symposium will explore all forms of irony in literature, focusing on literature in English from the Middle Ages to the ...",
-      "cfpDeadline": "2027-01-31",
+      "description": "FEB26–272027. International Conference on Art and Art Philosophy. Fri, Feb 26 – 27, 2027 Warsaw, PolandInterdisciplinaryArts. View · APR6–72027. International ...",
+      "cfpDeadline": "2027-02-26",
       "submissionStatus": "open",
-      "officialUrl": "https://essenglish.org/cfp-conferences-july-2027",
-      "sourceUrl": "https://essenglish.org/cfp-conferences-july-2027",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "calls-for-papers-for-conferences-taking-place-in-june-2027-essenglish-org-cfp-co",
-      "title": "Calls for papers for conferences taking place in June 2027",
-      "startDate": "2027-06-07",
-      "endDate": "2027-06-09",
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Social sciences",
-        "Humanities",
-        "Literature"
-      ],
-      "description": "For further details, please check the original call inserted below. CFP (para difusión) (1) Download. (Posted 10 October 2026) ... social sciences, the humanities ...",
-      "cfpDeadline": "2027-01-15",
-      "submissionStatus": "open",
-      "officialUrl": "https://essenglish.org/cfp-conferences-june-2027",
-      "sourceUrl": "https://essenglish.org/cfp-conferences-june-2027",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://conferenceineurope.net/arts/poland",
+      "sourceUrl": "https://conferenceineurope.net/arts/poland",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "jsnation-2027-the-main-javascript-conference-jsnation-com",
@@ -121,90 +94,26 @@
       "submissionStatus": "open",
       "officialUrl": "https://jsnation.com",
       "sourceUrl": "https://jsnation.com",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "baltic-connections-2027-a-conference-in-www-helsinki-fi-en-conferences-baltic-co",
-      "title": "Baltic Connections 2027: a Conference in",
-      "startDate": "2027-06-02",
-      "endDate": "2027-06-04",
+      "id": "global-conference-globeconference-org-call-for-papers",
+      "title": "Global Conference",
+      "startDate": "2027-09-21",
+      "endDate": "2027-09-23",
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
-        "Social sciences"
-      ],
-      "description": "Call for Papers: Baltic Connections 2027: a Conference in Social Science History ... social sciences to address various “East-West” historical processes and ...",
-      "cfpDeadline": "2027-06-02",
-      "submissionStatus": "open",
-      "officialUrl": "https://www.helsinki.fi/en/conferences/baltic-connections/call-papers-baltic-connections-2027-conference-social-science-history",
-      "sourceUrl": "https://www.helsinki.fi/en/conferences/baltic-connections/call-papers-baltic-connections-2027-conference-social-science-history",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "international-conferences-call-for-papers-sas-upenn-edu-taxonomy-term-16-ijaaipu",
-      "title": "international conferences",
-      "startDate": "2026-12-31",
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Cultural studies",
-        "Education",
-        "Visual art",
-        "Digital humanities",
-        "Social sciences",
-        "Humanities",
-        "Literature",
-        "Pedagogy"
-      ],
-      "description": "submit propposals to: https://cfplist.com/nemla/Home/CFP · Mirrors of ... cultural studies and historical approaches · ecocriticism and environmental ...",
-      "cfpDeadline": "2026-12-31",
-      "submissionStatus": "open",
-      "officialUrl": "https://call-for-papers.sas.upenn.edu/taxonomy/term/16/ijaaipublishing%40yahoo.com?__im-spRILOHV=7913252729518588695&__im-vhaScLrB=15397687988215221208&page=6",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/taxonomy/term/16/ijaaipublishing%40yahoo.com?__im-spRILOHV=7913252729518588695&__im-vhaScLrB=15397687988215221208&page=6",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "publications-international-conference-on-educational-www-icetol-com-icetol-2027-",
-      "title": "Publications — International Conference on Educational",
-      "startDate": "2027-08-31",
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Media education",
+        "Science studies",
         "Education"
       ],
-      "description": "EDMETIC is an open-access, peer-reviewed academic journal focused on media education and educational technology. ... Call for Papers. JEMUR Journal of ...",
-      "cfpDeadline": "2027-08-31",
+      "description": "Call for Papers. GLOBE Conference is a premier academic gathering ... Social Science Studies; Sports Management; Medical Tourism; Strategy & Global ...",
+      "cfpDeadline": "2027-09-21",
       "submissionStatus": "open",
-      "officialUrl": "https://www.icetol.com/icetol-2027/publications",
-      "sourceUrl": "https://www.icetol.com/icetol-2027/publications",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "the-european-conference-on-arts-ecah-iafor-org-call-for-papers",
-      "title": "The European Conference on Arts",
-      "startDate": "2027-01-15",
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Humanities",
-        "Education",
-        "Visual art",
-        "Literature"
-      ],
-      "description": "The Call for Papers is now open for The 15th European Conference on Arts and Humanities (ECAH2027).",
-      "cfpDeadline": "2027-03-19",
-      "submissionStatus": "open",
-      "officialUrl": "https://ecah.iafor.org/call-for-papers",
-      "sourceUrl": "https://ecah.iafor.org/call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://globeconference.org/call-for-papers",
+      "sourceUrl": "https://globeconference.org/call-for-papers",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "court-and-literature-conference-call-for-papers-www-tcd-ie-ahss-news-and-events-",
@@ -225,185 +134,234 @@
       "submissionStatus": "open",
       "officialUrl": "https://www.tcd.ie/ahss/news-and-events/events/court-and-literature-conference-call-for-papers",
       "sourceUrl": "https://www.tcd.ie/ahss/news-and-events/events/court-and-literature-conference-call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "the-world-s-largest-index-list-www-manuscriptlink-com-cfp-listbysubject-type-eve",
-      "title": "The World's Largest Index/List",
-      "startDate": "2026-12-17",
-      "endDate": null,
+      "id": "civae-conference-on-arts-in-education-www-civae-org",
+      "title": "CIVAE Conference on Arts in Education",
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-18",
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
         "Art education",
         "Education",
-        "Critical age studies",
+        "Visual art",
+        "Artistic research",
+        "Cultural studies",
+        "Humanities",
+        "Literature",
+        "Pedagogy"
+      ],
+      "description": "Emerging technologies in art education; Artificial intelligence and ... CALL FOR PAPERS. Welcome to the 9th Interdisciplinary and Virtual Conference ...",
+      "cfpDeadline": "2027-02-15",
+      "submissionStatus": "open",
+      "officialUrl": "https://www.civae.org",
+      "sourceUrl": "https://www.civae.org",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "calls-for-papers-for-conferences-taking-place-in-july-2027-essenglish-org-cfp-co",
+      "title": "Calls for papers for conferences taking place in July 2027",
+      "startDate": "2027-07-06",
+      "endDate": "2027-07-09",
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Literature"
+      ],
+      "description": "The 19th International Connotations Symposium will explore all forms of irony in literature, focusing on literature in English from the Middle Ages to the ...",
+      "cfpDeadline": "2027-01-08",
+      "submissionStatus": "open",
+      "officialUrl": "https://essenglish.org/cfp-conferences-july-2027",
+      "sourceUrl": "https://essenglish.org/cfp-conferences-july-2027",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "5-call-for-papers-sas-upenn-edu-cfp-2026-page-4",
+      "title": "5",
+      "startDate": "2026-12-14",
+      "endDate": null,
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Visual art",
         "Social sciences",
         "Humanities",
         "Literature"
       ],
-      "description": "The World's Largest Index of Call For Papers. Sign In · Sign Up. Event. Event; Journal.",
-      "cfpDeadline": "2027-01-31",
+      "description": "Call for submissions to the Australasian Journal of Popular Culture (16.1 2027) ... It occurs through story, song, movement, visual art, spirituality, community ...",
+      "cfpDeadline": "2026-12-14",
       "submissionStatus": "open",
-      "officialUrl": "https://www.manuscriptlink.com/cfp/listBySubject?type=event&subject=4.19&count=submission",
-      "sourceUrl": "https://www.manuscriptlink.com/cfp/listBySubject?type=event&subject=4.19&count=submission",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "ecrea-weekly-digest-articles-ecrea-eu-page-18206",
-      "title": "ECREA Weekly Digest Articles",
-      "startDate": "2027-06-03",
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Science studies",
-        "Education"
-      ],
-      "description": "Disciplines include media and communication studies, computer science, film studies, educational science, studies in religion, and history. ... cfp-familiar-feeds ...",
-      "cfpDeadline": "2027-02-01",
-      "submissionStatus": "open",
-      "officialUrl": "https://ecrea.eu/page-18206",
-      "sourceUrl": "https://ecrea.eu/page-18206",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "current-open-art-calls-for-entry-artcall-org-calls",
-      "title": "Current Open Art Calls For Entry",
-      "startDate": "2027-03-30",
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Visual art"
-      ],
-      "description": "SBCUSD 2027 Visual Art Showcase. Entry Deadline: Mar 30, 2027, 11:59:00 ... Call for Submissions: The 11th CICA New Media Art Conference & Exhibitions 2027 ...",
-      "cfpDeadline": "2027-03-30",
-      "submissionStatus": "open",
-      "officialUrl": "https://artcall.org/calls",
-      "sourceUrl": "https://artcall.org/calls",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "calls-events-iaspm-norden-wordpress-com-iaspmnorden-wordpress-com-callevents",
-      "title": "Calls+Events - IASPM Norden - WordPress.com",
-      "startDate": "2026-12-15",
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Artistic research"
-      ],
-      "description": "CfP: “Call for Papers: “”A 'postfeminist sensibility' 20 years on: Examining transformations in contemporary media cultures” (Oct. 30, 2026). Feminist media ...",
-      "cfpDeadline": "2026-12-15",
-      "submissionStatus": "open",
-      "officialUrl": "https://iaspmnorden.wordpress.com/callevents",
-      "sourceUrl": "https://iaspmnorden.wordpress.com/callevents",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "my-drupal-www-sociology-al-en-conferences-call-papers",
-      "title": "My Drupal",
-      "startDate": "2027-05-07",
-      "endDate": "2027-05-08",
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Future studies",
-        "Education"
-      ],
-      "description": "Call for papers. Sport and art represent two complementary dimensions of ... Comparative, Historical, Regional, Global and Future Studies · TS10. Security ...",
-      "cfpDeadline": "2027-02-15",
-      "submissionStatus": "open",
-      "officialUrl": "https://www.sociology.al/en/conferences/call-papers",
-      "sourceUrl": "https://www.sociology.al/en/conferences/call-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "calls-for-papers-www-artmarketstudies-org-category-calls-for-papers",
-      "title": "Calls for Papers",
-      "startDate": "2027-05-11",
-      "endDate": "2027-05-12",
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Artistic research",
-        "Visual art"
-      ],
-      "description": "We are pleased to announce the call for academic papers, professional presentations, and manifestations of artistic research for our next MACCH conference, ...",
-      "cfpDeadline": "2027-05-11",
-      "submissionStatus": "open",
-      "officialUrl": "https://www.artmarketstudies.org/category/calls-for-papers",
-      "sourceUrl": "https://www.artmarketstudies.org/category/calls-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "future-tech-2027-futuretech-nl",
-      "title": "Future Tech 2027",
-      "startDate": "2027-03-10",
-      "endDate": "2027-03-11",
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Creative coding"
-      ],
-      "description": "Mar 10, 2021. The call for papers is open. 10 & 11 March 2027, Jaarbeurs Utrecht ... I ♥ Event-driven, Dev Communities, & Creative Coding ...",
-      "cfpDeadline": "2027-03-11",
-      "submissionStatus": "open",
-      "officialUrl": "https://futuretech.nl",
-      "sourceUrl": "https://futuretech.nl",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "cicea-international-conference-2027-call-for-papers-www-cicea-eu-index-php-organ",
-      "title": "CiCea International Conference 2027: Call for Papers",
-      "startDate": "2027-04-26",
-      "endDate": null,
-      "city": null,
-      "country": "Austria",
-      "continent": "Europe",
-      "categories": [
-        "Education"
-      ],
-      "description": "CiCea International Conference 2027: Call for Papers ; Oxana Schabasser, University for Continuing Education Krems, Austria ; Jamie Hopkin, University of the West ...",
-      "cfpDeadline": null,
-      "submissionStatus": "unknown",
-      "officialUrl": "https://www.cicea.eu/index.php/organisation-meetings/conferences/cicea-international-conference-2027-call-for-papers",
-      "sourceUrl": "https://www.cicea.eu/index.php/organisation-meetings/conferences/cicea-international-conference-2027-call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026?page=4",
+      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026?page=4",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "new-cfps-easychair-org-cfp-new",
       "title": "New CFPs",
-      "startDate": "2027-02-01",
+      "startDate": "2027-07-19",
       "endDate": null,
-      "city": "Berlin",
-      "country": "Germany",
-      "continent": "Europe",
+      "city": null,
+      "country": null,
+      "continent": null,
       "categories": [
-        "Pedagogy",
         "Education",
-        "Digital humanities",
+        "Artistic research"
+      ],
+      "description": "International Conference on Education 2026: Empowering Education Through Diversity and Sustainability for Inclusive Futures ... Call for Papers Nullcon ...",
+      "cfpDeadline": "2027-07-19",
+      "submissionStatus": "open",
+      "officialUrl": "https://easychair.org/cfp/new",
+      "sourceUrl": "https://easychair.org/cfp/new",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "aah-2027-call-for-papers-forarthistory-org-uk-conference-2027-exeter-aah-2027-ca",
+      "title": "AAH 2027 Call for Papers",
+      "startDate": "2027-04-07",
+      "endDate": "2027-04-09",
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Art education",
+        "Education",
+        "Visual art"
+      ],
+      "description": "... 2027 Call for Papers Proposal Submission Form. After the ... (In)visible Hands and City-Making: Art Education, Labour, and Modernities in the Global South.",
+      "cfpDeadline": "2027-04-07",
+      "submissionStatus": "open",
+      "officialUrl": "https://forarthistory.org.uk/conference-2027-exeter-aah-2027-call-for-papers",
+      "sourceUrl": "https://forarthistory.org.uk/conference-2027-exeter-aah-2027-call-for-papers",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "csedu-2027-scitevents-csedu-scitevents-org-callforpapers-aspx",
+      "title": "CSEDU 2027 - SCITEVENTS",
+      "startDate": "2026-12-01",
+      "endDate": null,
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Education"
+      ],
+      "description": "European Society for Engineering Education. International Society for Engineering Education. Logistics: Science and Technology Events, Lda. Call for Papers.",
+      "cfpDeadline": "2026-12-01",
+      "submissionStatus": "open",
+      "officialUrl": "https://csedu.scitevents.org/callforpapers.aspx",
+      "sourceUrl": "https://csedu.scitevents.org/callforpapers.aspx",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "2027-cfp-culturalstudiesassociation-org-conference-2027-cfp",
+      "title": "2027 CFP",
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-05",
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Cultural studies",
+        "Pedagogy"
+      ],
+      "description": "2027 Cultural Studies Association (CSA) Annual Conference: Thresholds · June 3-5, 2027 · Fully Online · Deadline for Submissions: Friday, November 20, 2026.",
+      "cfpDeadline": "2027-06-03",
+      "submissionStatus": "open",
+      "officialUrl": "https://culturalstudiesassociation.org/conference/2027-cfp",
+      "sourceUrl": "https://culturalstudiesassociation.org/conference/2027-cfp",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "recent-entries-esse-essenglish-org-cfp-recent-entries",
+      "title": "Recent Entries – ESSE",
+      "startDate": "2026-12-20",
+      "endDate": "2027-07-10",
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
         "Humanities",
         "Literature"
       ],
-      "description": "Nov 12, 2026, cybersecurity information technology computing education · Nullcon Berlin 2026, Call for Papers Nullcon Berlin 2026, Berlin, Germany, Jul 10, 2026 ...",
-      "cfpDeadline": null,
-      "submissionStatus": "unknown",
-      "officialUrl": "https://easychair.org/cfp/new",
-      "sourceUrl": "https://easychair.org/cfp/new",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "description": "Deadline for submissions: 20 December 2026. The Humanities Write Back. Published on 23rd November 2026 in Calls for Conference Papers · The Humanities ...",
+      "cfpDeadline": "2026-12-20",
+      "submissionStatus": "open",
+      "officialUrl": "https://essenglish.org/cfp-recent-entries",
+      "sourceUrl": "https://essenglish.org/cfp-recent-entries",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "art-and-technology-research-creative-future-lab-creativefuture-hkust-gz-edu-cn-a",
-      "title": "Art and Technology Research - Creative Future Lab",
+      "id": "other-organisations-events-eera-eera-ecer-de-other-organisations-events",
+      "title": "Other Organisations' Events | EERA",
+      "startDate": "2027-09-14",
+      "endDate": "2027-09-16",
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Pedagogy",
+        "Education"
+      ],
+      "description": "June 2026. Conference at Mälardalen University: AI in Writing Pedagogy - Call for Papers ... 2026. Read more · Teaching with AI in Europe: UCF & BUas Conference.",
+      "cfpDeadline": "2027-01-31",
+      "submissionStatus": "open",
+      "officialUrl": "https://eera-ecer.de/other-organisations-events",
+      "sourceUrl": "https://eera-ecer.de/other-organisations-events",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "calls-for-papers-2027-visual-arts-and-design-www-wcsce-org-call-for-papers-2027-",
+      "title": "Calls for Papers 2027 – Visual Arts and Design",
+      "startDate": "2026-12-01",
+      "endDate": null,
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Visual art",
+        "Education",
+        "Digital humanities",
+        "Social sciences",
+        "Cultural studies",
+        "Humanities",
+        "Literature"
+      ],
+      "description": "Conference Evaluation · RegistryCall for PapersDisciplinesRankingsMethodologySubmit a ConferenceBecome an Evaluator About WCSCE. About WCSCE Overview ...",
+      "cfpDeadline": "2026-12-01",
+      "submissionStatus": "open",
+      "officialUrl": "https://www.wcsce.org/call-for-papers/2027/visual-arts-and-design",
+      "sourceUrl": "https://www.wcsce.org/call-for-papers/2027/visual-arts-and-design",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "the-vienna-conference-on-the-social-sciences-vcss-iafor-org-call-for-papers",
+      "title": "The Vienna Conference on the Social Sciences",
+      "startDate": null,
+      "endDate": null,
+      "city": "Vienna",
+      "country": "Austria",
+      "continent": "Europe",
+      "categories": [
+        "Social sciences",
+        "Education",
+        "Cultural studies",
+        "Humanities"
+      ],
+      "description": "Call for Papers. Submit Your Research to Present at VCSS2026. The Vienna Conference on the Social Sciences (VCSS2026) invites abstract submissions from ...",
+      "cfpDeadline": "2026-12-15",
+      "submissionStatus": "open",
+      "officialUrl": "https://vcss.iafor.org/call-for-papers",
+      "sourceUrl": "https://vcss.iafor.org/call-for-papers",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "creative-future-lab-for-art-and-technology-research-hkust-gz-creativefuture-hkus",
+      "title": "Creative Future Lab for Art and Technology Research - hkust(gz)",
       "startDate": "2027-09-14",
       "endDate": "2027-09-17",
       "city": "Vienna",
@@ -419,7 +377,7 @@
       "submissionStatus": "unknown",
       "officialUrl": "https://creativefuture.hkust-gz.edu.cn/activities",
       "sourceUrl": "https://creativefuture.hkust-gz.edu.cn/activities",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "european-academy-of-design-home-eadresearch-org",
@@ -438,7 +396,25 @@
       "submissionStatus": "unknown",
       "officialUrl": "https://eadresearch.org",
       "sourceUrl": "https://eadresearch.org",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "the-future-of-education-conference-pixel-online-net-foe-index-php",
+      "title": "The Future of Education",
+      "startDate": "2027-06-16",
+      "endDate": null,
+      "city": null,
+      "country": "Italy",
+      "continent": "Europe",
+      "categories": [
+        "Education"
+      ],
+      "description": "... Call for Papers · Abstract Submission ... The 17th Edition of the International Conference The Future of Education will take place in Florence (Italy) on ...",
+      "cfpDeadline": null,
+      "submissionStatus": "unknown",
+      "officialUrl": "https://conference.pixel-online.net/FOE/index.php",
+      "sourceUrl": "https://conference.pixel-online.net/FOE/index.php",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "11th-international-conference-on-genocide-inogs-com-conferences-upcoming-confere",
@@ -456,26 +432,44 @@
       "submissionStatus": "unknown",
       "officialUrl": "https://inogs.com/conferences/upcoming-conference.html",
       "sourceUrl": "https://inogs.com/conferences/upcoming-conference.html",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "all-cfps-for-technology-easychair-org-cfp-topic-tid-84867",
-      "title": "All CFPs for \"technology\"",
-      "startDate": "2027-03-29",
+      "id": "category-job-opportunities-www-icohtec-org-category-jo",
+      "title": "Category: Job opportunities",
+      "startDate": null,
+      "endDate": null,
+      "city": "Toronto",
+      "country": "Canada",
+      "continent": "North America",
+      "categories": [
+        "Science studies"
+      ],
+      "description": "The 2027/28 research theme, Historical Reflections on Science Studies ... Call for Papers: Janus-Faced Science — Toronto Graduate Conference 2027 · Call ...",
+      "cfpDeadline": "2027-01-31",
+      "submissionStatus": "open",
+      "officialUrl": "https://www.icohtec.org/category/jo",
+      "sourceUrl": "https://www.icohtec.org/category/jo",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "aiucd-2027-call-for-papers-now-open-eadh-topics-lists-digitalhumanities-org-arch",
+      "title": "AIUCD 2027: Call for Papers now open - Eadh-topics",
+      "startDate": null,
       "endDate": null,
       "city": null,
-      "country": "Greece",
+      "country": "Italy",
       "continent": "Europe",
       "categories": [
-        "Technology and education",
-        "Social sciences"
+        "Digital humanities",
+        "Humanities"
       ],
-      "description": "Croatia May 22, 2026 ・ 12th International Conference on Information and Communication Technologies. Greece June 15, 2026 ・ technology social sciences ...",
-      "cfpDeadline": null,
-      "submissionStatus": "unknown",
-      "officialUrl": "https://easychair.org/cfp/topic?tid=84867",
-      "sourceUrl": "https://easychair.org/cfp/topic?tid=84867",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "description": "Nov 16, 2026. ... digital humanities research in Italy and Europe. We look forward to ... 2027. *CALL FOR PAPERS AIUCD 2027* *Generating Interpretations.",
+      "cfpDeadline": "2027-01-20",
+      "submissionStatus": "open",
+      "officialUrl": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/thread/Q5LHJIL5WBH6WCOFZZQSASOR2NOZVI64",
+      "sourceUrl": "https://lists.digitalhumanities.org/archives/list/eadh-topics@lists.digitalhumanities.org/thread/Q5LHJIL5WBH6WCOFZZQSASOR2NOZVI64",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "2027-humanities-and-social-sciences-icmhs-www-icmhs-org-call-for-papers",
@@ -486,15 +480,73 @@
       "country": null,
       "continent": null,
       "categories": [
-        "Humanities",
-        "Social sciences"
+        "Social sciences",
+        "Humanities"
       ],
       "description": "Call for papers 2027. The 12th International Conference on Modern Approach in Humanities and Social Sciences (ICMHS) which is held on 10 - 12 June 2027 ...",
       "cfpDeadline": null,
       "submissionStatus": "unknown",
       "officialUrl": "https://www.icmhs.org/call-for-papers",
       "sourceUrl": "https://www.icmhs.org/call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "manuscriptlink-com-cfp-detail-event-oodrpz-manuscriptlink-com-cfp-detail-event-o",
+      "title": "https://manuscriptlink.com/cfp/detail/event/OODRPZ",
+      "startDate": "2027-08-25",
+      "endDate": null,
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Craft education"
+      ],
+      "description": "No information is available for this page.",
+      "cfpDeadline": null,
+      "submissionStatus": "unknown",
+      "officialUrl": "https://manuscriptlink.com/cfp/detail/event/OODRPZEO59404943?v=date",
+      "sourceUrl": "https://manuscriptlink.com/cfp/detail/event/OODRPZEO59404943?v=date",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "sar-newsletter-september-2026-www-researchcatalogue-net-announcements-4923752",
+      "title": "SAR Newsletter September 2026",
+      "startDate": "2027-04-21",
+      "endDate": "2027-04-23",
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Artistic research",
+        "Education"
+      ],
+      "description": "... 2026 International Forum on Artistic Research, the 17th SAR Conference on Artistic Research. ... JAR Call for Submissions - Deadline September 30th 2026.",
+      "cfpDeadline": null,
+      "submissionStatus": "unknown",
+      "officialUrl": "https://www.researchcatalogue.net/announcements/4923752",
+      "sourceUrl": "https://www.researchcatalogue.net/announcements/4923752",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
+    },
+    {
+      "id": "educational-administration-www-call4paper-com-listbysubject-type-event-subject-7",
+      "title": "Educational Administration",
+      "startDate": "2026-12-03",
+      "endDate": null,
+      "city": null,
+      "country": null,
+      "continent": null,
+      "categories": [
+        "Craft education",
+        "Education",
+        "Social sciences",
+        "Humanities"
+      ],
+      "description": "The World's Largest Index of Call For Papers. Sign In · Sign Up. Event. Event; Journal.",
+      "cfpDeadline": null,
+      "submissionStatus": "unknown",
+      "officialUrl": "https://www.call4paper.com/listBySubject?type=event&subject=7.16&count=count",
+      "sourceUrl": "https://www.call4paper.com/listBySubject?type=event&subject=7.16&count=count",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "ieee-educon-2027-educon-conference-org-2027-authors-call-for-papers",
@@ -512,46 +564,45 @@
       "submissionStatus": "unknown",
       "officialUrl": "https://educon-conference.org/2027/authors/call-for-papers",
       "sourceUrl": "https://educon-conference.org/2027/authors/call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "the-world-s-largest-index-list-www-call4paper-com-listbysubject-type-event-subje",
-      "title": "The World's Largest Index/List",
-      "startDate": "2026-11-26",
+      "id": "the-3rd-annual-unesco-pmu-www-unesco-org-en-articles-call-papers-3rd-annual-unes",
+      "title": "the 3rd Annual UNESCO-PMU",
+      "startDate": "2026-12-05",
       "endDate": null,
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
-        "Technology and education",
-        "Education",
-        "Social sciences",
-        "Humanities"
+        "Future studies",
+        "Literature"
       ],
-      "description": "The World's Largest Index of Call For Papers. Sign In · Sign Up. Event. Event; Journal.",
+      "description": "Apr 11, 2024. Call for Papers for the 3rd Annual UNESCO-PMU Symposium. The ... Future studies · Futures literacy · World Futures Day · Youth · Management ...",
       "cfpDeadline": null,
       "submissionStatus": "unknown",
-      "officialUrl": "https://www.call4paper.com/listBySubject?type=event&subject=7.29&count=submission",
-      "sourceUrl": "https://www.call4paper.com/listBySubject?type=event&subject=7.29&count=submission",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://www.unesco.org/en/articles/call-papers-3rd-annual-unesco-pmu-symposium",
+      "sourceUrl": "https://www.unesco.org/en/articles/call-papers-3rd-annual-unesco-pmu-symposium",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "eadi-news-www-eadi-org-news-eadi-news",
-      "title": "EADI News",
-      "startDate": null,
-      "endDate": null,
+      "id": "european-healthcare-design-ehd-14-16-june-2027-www-europeanhealthcaredesign-eu",
+      "title": "European Healthcare Design: EHD 14–16 June 2027",
+      "startDate": "2027-06-14",
+      "endDate": "2027-06-16",
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
-        "Future studies"
+        "Design research",
+        "Education"
       ],
-      "description": "What Future Studies can bring to Global Development. 03 March 2026. This ... Call for papers: Views on Development from the Peripheries of Europe. 16-17 ...",
-      "cfpDeadline": "2026-12-31",
-      "submissionStatus": "open",
-      "officialUrl": "https://www.eadi.org/news/eadi-news",
-      "sourceUrl": "https://www.eadi.org/news/eadi-news",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "description": "The Call for Papers for the 2027 Congress has now been launched. View the ... design research to improve patient experience and staff productivity ...",
+      "cfpDeadline": null,
+      "submissionStatus": "unknown",
+      "officialUrl": "https://www.europeanhealthcaredesign.eu",
+      "sourceUrl": "https://www.europeanhealthcaredesign.eu",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "submissions-now-undergoing-review-ead-2027-trust-fba-up-pt-call-for-papers",
@@ -570,92 +621,44 @@
       "submissionStatus": "open",
       "officialUrl": "https://trust.fba.up.pt/call-for-papers",
       "sourceUrl": "https://trust.fba.up.pt/call-for-papers",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "participate-iced27-iced-temp-designsociety-org-participate",
-      "title": "Participate / ICED27",
+      "id": "eadi-news-www-eadi-org-news-eadi-news",
+      "title": "EADI News",
       "startDate": null,
       "endDate": null,
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
-        "Design research",
-        "Education"
+        "Future studies"
       ],
-      "description": "Call for Papers, May 1, 2026. Online Submission Opens, August 1, 2026 ... With the conference theme 'Design Research Meets Engineering Practice' we ...",
-      "cfpDeadline": "2027-01-29",
+      "description": "What Future Studies can bring to Global Development. 03 March 2026. This ... Call for papers: Views on Development from the Peripheries of Europe. 16-17 ...",
+      "cfpDeadline": "2026-12-31",
       "submissionStatus": "open",
-      "officialUrl": "https://iced-temp.designsociety.org/participate",
-      "sourceUrl": "https://iced-temp.designsociety.org/participate",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://www.eadi.org/news/eadi-news",
+      "sourceUrl": "https://www.eadi.org/news/eadi-news",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
-      "id": "07-call-for-papers-sas-upenn-edu-cfp-2026-07",
-      "title": "07",
+      "id": "calls-for-papers-www-artmarketstudies-org-category-calls-for-papers",
+      "title": "Calls for Papers",
       "startDate": null,
       "endDate": null,
       "city": null,
       "country": null,
       "continent": null,
       "categories": [
-        "Cultural studies",
-        "Education",
-        "Social sciences",
-        "Humanities",
-        "Literature"
+        "Artistic research",
+        "Visual art"
       ],
-      "description": "cultural studies and historical approaches · ecocriticism and environmental studies · eighteenth century · english-education · ethnicity and national identity ...",
-      "cfpDeadline": "2027-06-07",
+      "description": "We are pleased to announce the call for academic papers, professional presentations, and manifestations of artistic research for our next MACCH conference, ...",
+      "cfpDeadline": "2027-05-11",
       "submissionStatus": "open",
-      "officialUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/07",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/cfp/2026/07",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "linked-data-api-international-landscape-report-nfdi4culture-de-id-e7149-about-ht",
-      "title": "Linked Data API - International Landscape Report",
-      "startDate": null,
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Digital humanities",
-        "Education",
-        "Visual art",
-        "Humanities"
-      ],
-      "description": "Nov 5, 2026. CALLS Call for Papers: DH Benelux 2027 \"With the theme Where Is Digital Humanities?, DH Benelux 2027 invites the community to ask where — with ...",
-      "cfpDeadline": "2026-12-09",
-      "submissionStatus": "open",
-      "officialUrl": "https://nfdi4culture.de/id/E7149/about.html",
-      "sourceUrl": "https://nfdi4culture.de/id/E7149/about.html",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
-    },
-    {
-      "id": "call-for-papers-university-of-pennsylvania-call-for-papers-sas-upenn-edu-taxonom",
-      "title": "call for papers - University of Pennsylvania",
-      "startDate": null,
-      "endDate": null,
-      "city": null,
-      "country": null,
-      "continent": null,
-      "categories": [
-        "Interdisciplinary arts",
-        "Education",
-        "Visual art",
-        "Digital humanities",
-        "Humanities",
-        "Literature"
-      ],
-      "description": "Friday, April 10, 2026. 11–12 June 2026 ... CFP: Interdisciplinary Arts Activism for Impact ... Sunday, March 15, 2026. Call for Papers: MLA 2027 - Los Angeles.",
-      "cfpDeadline": "2027-09-01",
-      "submissionStatus": "open",
-      "officialUrl": "https://call-for-papers.sas.upenn.edu/taxonomy/term/21/all?page=9",
-      "sourceUrl": "https://call-for-papers.sas.upenn.edu/taxonomy/term/21/all?page=9",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "officialUrl": "https://www.artmarketstudies.org/category/calls-for-papers",
+      "sourceUrl": "https://www.artmarketstudies.org/category/calls-for-papers",
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     },
     {
       "id": "generations-at-work-a-fairer-future-for-learning-earning-and-longevity-www-dcu-i",
@@ -676,7 +679,7 @@
       "submissionStatus": "upcoming",
       "officialUrl": "https://www.dcu.ie/agefriendly/AFU-Conference-2026",
       "sourceUrl": "https://www.dcu.ie/agefriendly/AFU-Conference-2026",
-      "lastChecked": "2026-11-23T16:01:42.661Z"
+      "lastChecked": "2026-11-30T16:59:03.762Z"
     }
   ]
 }
